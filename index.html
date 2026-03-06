@@ -3,107 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sudo9 - Sudoku Puzzle Game</title>
+    <title>Eggplant Studio</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f7; color: #1d1d1f; }
-        .hero { background: linear-gradient(135deg, #6C3CE1 0%, #9B6BFF 100%); color: white; text-align: center; padding: 80px 20px 60px; }
-        .hero h1 { font-size: 3em; margin-bottom: 10px; }
-        .hero .subtitle { font-size: 1.3em; opacity: 0.9; margin-bottom: 30px; }
-        .hero .badge { display: inline-block; background: rgba(255,255,255,0.2); border-radius: 20px; padding: 8px 20px; font-size: 0.9em; }
-        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
-        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin: 40px 0; }
-        .feature { background: white; border-radius: 16px; padding: 28px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-        .feature .icon { font-size: 2.5em; margin-bottom: 12px; }
-        .feature h3 { margin-bottom: 8px; color: #6C3CE1; }
-        .feature p { color: #666; font-size: 0.95em; line-height: 1.5; }
-        .section { background: white; border-radius: 16px; padding: 32px; margin: 24px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-        .section h2 { color: #6C3CE1; margin-bottom: 16px; }
-        .section p, .section li { line-height: 1.7; color: #444; }
-        .section ul { padding-left: 20px; }
-        .section li { margin-bottom: 8px; }
-        .app-store-btn { display: inline-block; margin-top: 20px; background: black; color: white; padding: 14px 32px; border-radius: 12px; text-decoration: none; font-size: 1.1em; transition: transform 0.2s; }
-        .app-store-btn:hover { transform: scale(1.05); }
-        footer { text-align: center; padding: 30px; color: #999; font-size: 0.85em; }
-        footer a { color: #6C3CE1; text-decoration: none; }
-        a { color: #6C3CE1; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f7; color: #1d1d1f; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .container { text-align: center; padding: 40px 20px; }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        p { color: #666; margin-bottom: 30px; font-size: 1.1em; }
+        .projects a { display: inline-block; background: linear-gradient(135deg, #6C3CE1, #9B6BFF); color: white; padding: 16px 36px; border-radius: 14px; text-decoration: none; font-size: 1.1em; margin: 8px; transition: transform 0.2s; }
+        .projects a:hover { transform: scale(1.05); }
     </style>
 </head>
 <body>
-
-<div class="hero">
-    <h1>🔢 Sudo9</h1>
-    <p class="subtitle">A clean, elegant Sudoku puzzle game for iOS</p>
-    <span class="badge">🧩 Classic Sudoku • Multiple Difficulties • No Account Required</span>
-</div>
-
 <div class="container">
-    <div class="features">
-        <div class="feature">
-            <div class="icon">🎯</div>
-            <h3>Pure Sudoku</h3>
-            <p>Classic 9×9 Sudoku puzzles with clean, distraction-free design.</p>
-        </div>
-        <div class="feature">
-            <div class="icon">📊</div>
-            <h3>Multiple Levels</h3>
-            <p>From beginner to expert — challenge yourself at your own pace.</p>
-        </div>
-        <div class="feature">
-            <div class="icon">🔒</div>
-            <h3>Privacy First</h3>
-            <p>No account needed. All data stays on your device.</p>
-        </div>
-        <div class="feature">
-            <div class="icon">🚫</div>
-            <h3>Remove Ads</h3>
-            <p>One-time purchase to enjoy an ad-free experience.</p>
-        </div>
-    </div>
-
-    <div style="text-align:center;">
-        <a href="https://apps.apple.com/app/sudo9" class="app-store-btn">📱 Download on the App Store</a>
+    <h1>🍆 Eggplant Studio</h1>
+    <p>We make games.</p>
+    <div class="projects">
+        <a href="/sudo9/">🔢 Sudo9</a>
     </div>
 </div>
-
-<div class="container" id="privacy">
-    <div class="section">
-        <h2>Privacy Policy</h2>
-        <p><em>Last updated: February 27, 2026</em></p>
-        <br>
-        <p>Sudo9 ("we", "our", or "the app") is a Sudoku puzzle game. We take your privacy seriously. This policy explains what data we collect and how we use it.</p>
-
-        <h3 style="margin-top:24px;">1. Data We Collect</h3>
-        <p>We do not collect any personal information. Sudo9 does not require account registration, login, or any personal data to function. Your game progress is stored locally on your device only.</p>
-
-        <h3 style="margin-top:24px;">2. Third-Party Services</h3>
-        <p>Sudo9 uses the following third-party services:</p>
-        <ul>
-            <li><strong>Google AdMob</strong> — to display advertisements. AdMob may collect device identifiers and usage data for ad personalization. You can opt out of personalized ads in your device settings. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
-            <li><strong>Apple StoreKit</strong> — to process in-app purchases (Remove Ads). Purchase transactions are handled by Apple. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
-        </ul>
-
-        <h3 style="margin-top:24px;">3. In-App Purchases</h3>
-        <p>Sudo9 offers a one-time "Remove Ads" purchase. This transaction is processed entirely by Apple through the App Store. We do not collect or store any payment information.</p>
-
-        <h3 style="margin-top:24px;">4. Data Storage</h3>
-        <p>All game data (progress, settings, preferences) is stored locally on your device. We do not transmit any game data to external servers.</p>
-
-        <h3 style="margin-top:24px;">5. Children's Privacy</h3>
-        <p>Sudo9 is rated 4+ and does not knowingly collect any personal information from children. The app contains third-party ads which may be subject to their own privacy policies.</p>
-
-        <h3 style="margin-top:24px;">6. Changes to This Policy</h3>
-        <p>We may update this privacy policy from time to time. Changes will be reflected with an updated date at the top of this page.</p>
-
-        <h3 style="margin-top:24px;">7. Contact</h3>
-        <p>If you have any questions about this privacy policy, please contact us at: <a href="mailto:kojimadad2024@gmail.com">kojimadad2024@gmail.com</a></p>
-    </div>
-</div>
-
-<footer>
-    <p>&copy; 2026 Eggplant Studio. All rights reserved.</p>
-    <p><a href="#privacy">Privacy Policy</a> · <a href="/app-ads.txt">app-ads.txt</a></p>
-</footer>
-
 </body>
 </html>
